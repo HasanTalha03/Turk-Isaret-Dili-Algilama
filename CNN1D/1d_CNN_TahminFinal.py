@@ -41,7 +41,7 @@ actions = np.array([
     'var', 'yanlış', 'yapmak', 'yardım', 'yarın', 'yemek', 'yemek_pişirmek', 'yok', 'zaman', 'zor'
 ])
 
-BASE_PATH = r'C:\Users\MSI\Desktop\Python\Turk-Isaret-Dili-Algilama\Autsl_Final'
+BASE_PATH = r'os.path.dirname(os.path.abspath(__file__))'
 MODEL_PATH = os.path.join(BASE_PATH, 'tid_70_kelime_cnn1d_best.h5')
 
 if os.path.exists(MODEL_PATH):
