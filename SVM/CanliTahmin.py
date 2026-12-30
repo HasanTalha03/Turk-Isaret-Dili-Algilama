@@ -4,7 +4,7 @@ import joblib
 import numpy as np
 from collections import deque, Counter
 import time
-
+import os
 
 BASE_PATH = os.path.dirname(os.path.abspath(__file__))
 model = joblib.load(os.path.join(BASE_PATH, 'tid_model_svm.pkl'))
