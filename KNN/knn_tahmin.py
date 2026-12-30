@@ -7,8 +7,9 @@ import time
 import os
 
 
-model_path = r'C:\Users\MSI\Desktop\Python\Turk-Isaret-Dili-Algilama\model_kayit\KNN\isaret_dili_knn.pkl'
-encoder_path = r'C:\Users\MSI\Desktop\Python\Turk-Isaret-Dili-Algilama\model_kayit\KNN\label_encoder_knn.pkl'
+BASE_PATH = os.path.dirname(os.path.abspath(__file__))
+model_path = os.path.join(BASE_PATH, 'isaret_dili_knn.pkl')
+encoder_path = os.path.join(BASE_PATH, 'label_encoder_knn.pkl')
 
 knn = joblib.load(model_path)
 le = joblib.load(encoder_path)
