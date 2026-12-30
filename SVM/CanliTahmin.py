@@ -6,8 +6,9 @@ from collections import deque, Counter
 import time
 
 
-model = joblib.load('tid_model_svm.pkl') # Daha önce kaydettiğimiz svm modelini ve scaler i çağırıyoruz
-scaler = joblib.load('scaler.pkl')
+BASE_PATH = os.path.dirname(os.path.abspath(__file__))
+model = joblib.load(os.path.join(BASE_PATH, 'tid_model_svm.pkl'))
+scaler = joblib.load(os.path.join(BASE_PATH, 'scaler.pkl'))
 
 
 tahmin_gecmisi = deque(maxlen=20)
