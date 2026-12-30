@@ -3,7 +3,7 @@ from ultralytics import YOLO
 import numpy as np
 
 # Google Colab'de oluşturup indirdiğimiz modeli kullandık
-model_path = r'C:\Users\MSI\Desktop\Python\Turk-Isaret-Dili-Algilama\YOLO\best.pt'
+model_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "best.pt")
 model = YOLO(model_path)
 
 
