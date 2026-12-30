@@ -1,6 +1,7 @@
 import cv2
 from ultralytics import YOLO
 import numpy as np
+import os
 
 # Google Colab'de oluşturup indirdiğimiz modeli kullandık
 model_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "best.pt")
