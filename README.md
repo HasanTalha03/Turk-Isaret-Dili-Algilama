@@ -20,7 +20,6 @@ Aynı zamanda algılanan işaretleri yazıya ve sese dönüştürerek işaret di
 | KNN (k=3) | `KNN/` | Harfler | El koordinatları |
 | SVM (RBF) | `SVM/` | Harfler | El koordinatları |
 | YOLO | `YOLO/` | Harfler | Görüntü |
-| BiLSTM | `BiLSTM/` | 11 kelime | Koordinat dizisi |
 | 1D CNN | `CNN1D/` | 70 kelime | Koordinat dizisi (60 kare) |
 
 Harf modelleri tek bir kareye bakarken, kelime modelleri hareketin zaman içindeki değişimini de değerlendirir.
