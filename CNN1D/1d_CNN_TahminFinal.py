@@ -6,7 +6,7 @@ import os
 import io
 from gtts import gTTS
 import pygame
-from tensorflow.keras.models import load_model
+from tf_keras.models import load_model
 from PIL import ImageFont, ImageDraw, Image  # Türkçe karakter çizimi için eklendi
 
 # ==================================================
@@ -41,7 +41,7 @@ actions = np.array([
     'var', 'yanlış', 'yapmak', 'yardım', 'yarın', 'yemek', 'yemek_pişirmek', 'yok', 'zaman', 'zor'
 ])
 
-BASE_PATH = r'os.path.dirname(os.path.abspath(__file__))'
+BASE_PATH = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(BASE_PATH, 'tid_70_kelime_cnn1d_best.h5')
 
 if os.path.exists(MODEL_PATH):
